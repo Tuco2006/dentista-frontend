@@ -1,4 +1,6 @@
-const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:3001/api";
+// Sempre relativo: o proxy configurado em next.config.ts encaminha /api/* para
+// o backend real, mantendo o cookie de sessão first-party (ver next.config.ts).
+const API_URL = "/api";
 
 export class ApiError extends Error {
   status: number;
