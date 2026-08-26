@@ -1,5 +1,10 @@
 {
   "env": {
     "BACKEND_URL": "https://dentista-backend-r5cx.onrender.com"
+  },
+  "build": {
+    "env": {
+      "BACKEND_URL": "https://dentista-backend-r5cx.onrender.com"
+    }
   }
 }
