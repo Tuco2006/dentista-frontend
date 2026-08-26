@@ -1,0 +1,5 @@
+{
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://dentista-backend-r5cx.onrender.com/api"
+  }
+}
